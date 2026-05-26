@@ -1,0 +1,6 @@
+Wiring Issues: Double-check the connections between the Arduino and MPU6050:
+
+    VCC to 5V (or 3.3V depending on your MPU6050 variant).
+    GND to GND.
+    SDA to SDA (A4 on Arduino Uno).
+    SCL to SCL (A5 on Arduino Uno).
